@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b20">
+<title>إلى سلمى، مع بداية سنة جديدة ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--night:#090b20;--pink:#ff8eae;--cream:#fff2e8;--gold:#f5d69a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--cream);font-family:'Cairo',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 15%,#35204c 0%,transparent 48%),radial-gradient(ellipse at 10% 85%,#19234c 0%,transparent 42%),linear-gradient(160deg,#090b20,#11132c 60%,#1a1027)}
+.stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:.12;transform:scale(.5)}}
+main{position:relative;z-index:1}
+section{min-height:100svh;padding:90px 22px;display:flex;align-items:center;justify-content:center}
+.hero{text-align:center;position:relative}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:.78rem;margin-bottom:22px}
+h1{font-size:clamp(3.5rem,12vw,8rem);line-height:1.12;margin:0;color:#fff;font-weight:800;text-shadow:0 0 45px #ff8eae55}
+h1 span{display:block;color:var(--pink);font-family:'Playfair Display',serif;font-size:.72em;font-weight:600;letter-spacing:2px}
+.hero p{max-width:620px;margin:28px auto 34px;color:#e7dce8;font-size:clamp(1rem,2.6vw,1.2rem);line-height:2}
+.btn{border:1px solid #ffb4c8;background:linear-gradient(135deg,#ff9ab7,#e96b9b);color:#271022;padding:14px 30px;border-radius:50px;font:700 1rem 'Cairo';cursor:pointer;box-shadow:0 10px 35px #f46c9b44;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 45px #f46c9b77}
+.scroll{position:absolute;bottom:30px;right:50%;transform:translateX(50%);color:#b8a9c4;font-size:.8rem;letter-spacing:1px}
+.scroll:after{content:"↓";display:block;font-size:1.4rem;text-align:center;color:var(--pink);animation:bob 1.5s infinite}
+@keyframes bob{50%{transform:translateY(7px)}}
+.content{width:min(900px,100%);margin:auto}
+.kicker{color:var(--pink);font-size:.85rem;letter-spacing:2px;text-align:center}
+h2{font-size:clamp(2rem,6vw,3.6rem);text-align:center;margin:10px 0 30px;line-height:1.4}
+.glass{background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff20;border-radius:28px;padding:clamp(24px,5vw,55px);box-shadow:0 25px 80px #0004;backdrop-filter:blur(12px)}
+.letter{font-size:1.08rem;line-height:2.35;color:#f2e6ed;white-space:pre-line}
+.signature{color:var(--gold);font-size:1.4rem;margin-top:24px;font-weight:700}
+.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.promise{padding:24px 16px;text-align:center;border-radius:22px;background:#ffffff0b;border:1px solid #ffffff17}
+.promise .emoji{font-size:2rem;display:block;margin-bottom:12px}
+.promise h3{color:var(--gold);margin:0 0 8px;font-size:1rem}
+.promise p{color:#d8cbd9;margin:0;line-height:1.8;font-size:.9rem}
+.final{text-align:center}
+.big-heart{font-size:clamp(4rem,15vw,8rem);display:inline-block;filter:drop-shadow(0 0 25px #ff6d9d);animation:heartbeat 1.3s infinite}
+@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.13)}30%{transform:scale(1)}45%{transform:scale(1.08)}}
+.final h2{margin:20px 0 12px}
+.final p{color:#e4d5e3;font-size:1.1rem;line-height:2}
+footer{text-align:center;padding:30px 15px 50px;color:#a99ab1;font-size:.8rem}
+.heart-float{position:absolute;bottom:-30px;color:#ff9db9;animation:floatUp linear forwards;opacity:.8}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:650px){section{padding:75px 18px}.promise-grid{grid-template-columns:1fr}.promise{padding:20px}.letter{font-size:1rem}.scroll{bottom:18px}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">A LITTLE LOVE LETTER • 2027</div>
+    <h1>سلمى<span>يا أجمل حكاياتي</span></h1>
+    <p>سنة جديدة على الأبواب… ووسط كل الأمنيات، في أمنية واحدة مش محتاجة تتقال مرتين: إنك تفضلي قريبة من قلبي.</p>
+    <button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">افتحي رسالتي ❤️</button>
+  </div>
+  <div class="scroll">كمّلي للنهاية</div>
+</section>
+
+<section id="letter">
+  <div class="content reveal">
+    <div class="kicker">FROM MY HEART TO YOURS</div>
+    <h2>رسالة صغيرة… بحب كبير</h2>
+    <div class="glass">
+      <div class="letter">سلمى حبيبتي،
+
+مع بداية سنة جديدة، حبيت أقولك إن وجودك في حياتي من الحاجات اللي بتخلّي الأيام أحلى، وإن في تفاصيل كتير عادية بتبقى مميزة لمجرد إنك جزء منها.
+
+مش عايز السنة الجديدة تكون مجرد رقم بيتغير في التقويم؛ نفسي تكون سنة نضحك فيها أكتر، ونصنع ذكريات أجمل، ونعدّي أي يوم صعب وإحنا سند لبعض.
+
+أتمنى أشوفك دايمًا مبسوطة، مطمّنة، وبتحققي كل حاجة نفسك فيها. وأتمنى أكون سبب في ابتسامة تيجي على وشك، حتى في الأيام اللي مش سهلة.
+
+كل سنة وإنتِ حبيبتي، وكل سنة وإنتِ من أجمل الحاجات اللي حصلتلي. ❤️</div>
+      <div class="signature">بحبك، يوسف</div>
+    </div>
+  </div>
+</section>
+
+<section>
+ <div class="content reveal">
+   <div class="kicker">MY WISHES FOR US</div>
+   <h2>نفسي سنتنا تكون مليانة…</h2>
+   <div class="promise-grid">
+     <div class="promise"><span class="emoji">🌷</span><h3>ضحكة من القلب</h3><p>لحظات بسيطة، وضحك كتير، وأيام تفضل في الذاكرة.</p></div>
+     <div class="promise"><span class="emoji">🤍</span><h3>راحة وأمان</h3><p>نكون لبعض مكان هادي وسط دوشة الدنيا.</p></div>
+     <div class="promise"><span class="emoji">✨</span><h3>أحلام بتتحقق</h3><p>نشوف بعض بنكبر وبنوصل لكل اللي بنتمناه.</p></div>
+   </div>
+ </div>
+</section>
+
+<section>
+ <div class="content final reveal">
+   <div class="big-heart">❤️</div>
+   <div class="kicker">ONE LAST THING…</div>
+   <h2>كل سنة وإنتِ حبيبتي يا سلمى</h2>
+   <p>لو السنة الجديدة ليها أول أمنية،<br>فهي إن كل سنينك الجاية تكون حلوة…<br>وأكون جنبك وإحنا بنعيشها.</p>
+   <button class="btn" onclick="surprise()">اضغطي هنا لو ابتسمتي 🥹</button>
+   <p id="surpriseText" style="min-height:2em;color:var(--gold);font-weight:700"></p>
+ </div>
+</section>
+</main>
+<footer>صُنعت بكل الحب خصيصًا لسلمى ✦ 2027</footer>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';s.style.opacity=Math.random()*.7+.15;stars.appendChild(s)}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function floatHeart(){const h=document.createElement('span');h.className='heart-float';h.textContent=['♡','♥','✧'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*24)+'px';h.style.animationDuration=(6+Math.random()*5)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),11000)}
+setInterval(floatHeart,650);
+function surprise(){document.getElementById('surpriseText').textContent='ابتسامتك دي أحلى بداية سنة… ولسه عندي ليكي حب أكتر ❤️';for(let i=0;i<18;i++)setTimeout(floatHeart,i*80)}
+</script>
+</body>
+</html>
